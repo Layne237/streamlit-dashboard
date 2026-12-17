@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: streamlit-dashboard
-          image: myregistry/data-apps:SMV0
+          image: 4techcameroun/hca2026:SMV1
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8501
